@@ -1,0 +1,42 @@
+[
+  {
+    "id": 14,
+    "imageUrl": "https://keephere.ru/get/0NEjXOpXZM5/o/photo.jpg",
+    "title": "Классическая шаурма",
+    "types": [0, 1],
+    "sizes": [1, 2],
+    "price": 250,
+    "category": 7,
+    "rating": 9
+  },
+  {
+    "id": 15,
+    "imageUrl": "https://keephere.ru/get/0NEjXOpXZM5/o/photo.jpg",
+    "title": "Острая шаурма",
+    "types": [0],
+    "sizes": [1, 1.5],
+    "price": 270,
+    "category": 7,
+    "rating": 8
+  },
+  {
+    "id": 16,
+    "imageUrl": "https://keephere.ru/get/0NEjXOpXZM5/o/photo.jpg",
+    "title": "Сырная шаурма",
+    "types": [0],
+    "sizes": [1, 2],
+    "price": 300,
+    "category": 7,
+    "rating": 9
+  },
+  {
+    "id": 17,
+    "imageUrl": "https://keephere.ru/get/0NEjXOpXZM5/o/photo.jpg",
+    "title": "Вегетарианская шаурма",
+    "types": [1],
+    "sizes": [1],
+    "price": 220,
+    "category": 7,
+    "rating": 7
+  }
+]

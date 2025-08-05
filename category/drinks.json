@@ -1,0 +1,42 @@
+[
+  {
+    "id": 10,
+    "imageUrl": "https://keephere.ru/get/eNEjW6QRlWO/o/photo.jpg",
+    "title": "Кола",
+    "types": [0],
+    "sizes": [0.5, 1, 1.5],
+    "price": 120,
+    "category": 6,
+    "rating": 8
+  },
+  {
+    "id": 11,
+    "imageUrl": "https://keephere.ru/get/eNEjW6QRlWO/o/photo.jpg",
+    "title": "Фанта",
+    "types": [0],
+    "sizes": [0.5, 1],
+    "price": 110,
+    "category": 6,
+    "rating": 7
+  },
+  {
+    "id": 12,
+    "imageUrl": "https://keephere.ru/get/eNEjW6QRlWO/o/photo.jpg",
+    "title": "Спрайт",
+    "types": [0],
+    "sizes": [0.5, 1, 1.5],
+    "price": 115,
+    "category": 6,
+    "rating": 7
+  },
+  {
+    "id": 13,
+    "imageUrl": "https://keephere.ru/get/eNEjW6QRlWO/o/photo.jpg",
+    "title": "Минеральная вода",
+    "types": [0],
+    "sizes": [0.5, 1],
+    "price": 80,
+    "category": 6,
+    "rating": 6
+  }
+]
