@@ -1,6 +1,8 @@
-const express = require('express');
-const fs = require('fs');
-const cors = require('cors');
+// server.js
+import express from 'express';
+import fs from 'fs';
+import cors from 'cors';
+
 const app = express();
 const PORT = 3000;
 
@@ -14,6 +16,7 @@ app.get('/pizzas', (req, res) => {
     res.json(JSON.parse(data));
   });
 });
+
 app.get('/drinks', (req, res) => {
   fs.readFile('./category/drinks.json', 'utf8', (err, data) => {
     if (err) {
@@ -22,6 +25,7 @@ app.get('/drinks', (req, res) => {
     res.json(JSON.parse(data));
   });
 });
+
 app.get('/shaurma', (req, res) => {
   fs.readFile('./category/shaurma.json', 'utf8', (err, data) => {
     if (err) {
@@ -30,6 +34,7 @@ app.get('/shaurma', (req, res) => {
     res.json(JSON.parse(data));
   });
 });
+
 app.get('/sweets', (req, res) => {
   fs.readFile('./category/sweets.json', 'utf8', (err, data) => {
     if (err) {
